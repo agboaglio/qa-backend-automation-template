@@ -1,0 +1,30 @@
+[project]
+name = "qa-backend-automation-template"
+version = "0.1.0"
+description = "QA Automation template focused on API testing, data validation (Spanner) and performance (Locust)."
+requires-python = ">=3.11"
+dependencies = [
+  "pytest>=8.0.0",
+  "requests>=2.31.0",
+  "python-dotenv>=1.0.0",
+  "pydantic>=2.7.0",
+  "google-cloud-spanner>=3.44.0",
+  "locust>=2.24.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "api: API tests",
+  "data: Data validation tests",
+  "perf: Performance tests (Locust)",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: qa-backend-automation-template
+Version: 0.1.0
+Summary: QA Automation template focused on API testing, data validation (Spanner) and performance (Locust).
+Requires-Python: >=3.11
+Requires-Dist: pytest>=8.0.0
+Requires-Dist: requests>=2.31.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: pydantic>=2.7.0
+Requires-Dist: google-cloud-spanner>=3.44.0
+Requires-Dist: locust>=2.24.0

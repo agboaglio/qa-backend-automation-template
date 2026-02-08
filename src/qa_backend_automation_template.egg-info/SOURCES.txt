@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/clients/example_api.py
+src/core/http.py
+src/core/settings.py
+src/db/spanner_client.py
+src/qa_backend_automation_template.egg-info/PKG-INFO
+src/qa_backend_automation_template.egg-info/SOURCES.txt
+src/qa_backend_automation_template.egg-info/dependency_links.txt
+src/qa_backend_automation_template.egg-info/requires.txt
+src/qa_backend_automation_template.egg-info/top_level.txt
